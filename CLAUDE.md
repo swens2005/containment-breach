@@ -85,7 +85,10 @@ appear with the story that needs them.
   dashboard says so wherever it shows a number.
 - **Cost.** A live run has a token limit, a spending cap and a monthly
   cap, and stops when it reaches one. Tests and CI never call a model:
-  they replay recorded replies. Ask Meagan before any live run.
+  they replay recorded replies. Ask Meagan before any live run that
+  goes beyond her standing OK of 2 December 2026: Claude Haiku 5.5,
+  within $1 a run and $5 a month, with her key on her own computer
+  (story 16).
 - **Untrusted input is checked at every edge** with zod: attack files,
   run files, model replies, anything the scout fetches.
 - **No backend.** The public site is static, with a strict CSP `<meta>`

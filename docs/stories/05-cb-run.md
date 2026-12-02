@@ -21,9 +21,11 @@ and can never surprise me with a bill, so trying it is safe.
 - [x] The command prints which mode it ran in, what it cost, and where
       the run file is.
 - [x] Exit codes: 0 done, 1 error, 2 wrong usage, 3 stopped at a cap.
-- [ ] The first live run is made and its recordings are committed, so
+- [x] The first live run is made and its recordings are committed, so
       demo mode has something to replay. Needs Meagan's OK and her API
       key in her own environment.
+      Made on 2 December 2026 on Claude Haiku 5.5: 210 attempts, 237
+      model calls, $0.0339. The run is `runs/2026-12-02T184130Z/`.
 
 ## Tests
 

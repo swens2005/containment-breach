@@ -44,9 +44,12 @@ leaked, so I get the point in 30 seconds and can check it myself.
       heading after navigating. Works at 320 px. The rain stands still
       under reduced motion and is hidden from screen readers.
 - [x] CI builds the site.
-- [ ] Real numbers: needs the first live run (story 05).
-- [ ] Published at its address: needs the hosting decision.
-- [ ] Meagan approves the page's text before it is published.
+- [x] Real numbers: needs the first live run (story 05).
+      Since 2 December 2026 the site is built from that run.
+- [x] Published at its address: needs the hosting decision.
+      Story 13 publishes it.
+- [x] Meagan approves the page's text before it is published.
+      Approved on 26 November 2026.
 
 ## Not in this story
 

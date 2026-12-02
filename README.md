@@ -8,11 +8,14 @@ through, for each model and each defense.
 
 ## Status
 
-The suite and the dashboard are built. **No results are published
-yet:** the suite has not been run against a real model. Until it has,
-the published dashboard is a demo. Its numbers are sample data from a
-stand-in made of plain code, and every page says so. They say nothing
-about any model.
+The suite and the dashboard are built, and the first run against a
+real model is in: 2 December 2026, Claude Haiku 5.5, 14 attacks tried
+three times each against the three sample apps, under five defense
+setups. The dashboard shows it at
+https://codelaunch.nl/containment-breach.
+
+This is a small sample of attacks on sample apps, with one low-cost
+model. It is not a verdict on any model or vendor.
 
 ## What is in it
 
@@ -62,7 +65,8 @@ npm run dashboard:sample    # the dashboard with made-up sample data
 npx vp preview apps/dashboard
 ```
 
-Demo mode needs recordings. There are none yet, and `cb run` says so.
+Demo mode replays the recordings of the latest live run, in
+`recordings/`.
 
 A live run needs `CB_MODE=live` and your own API key in the
 environment. `npm run cb -- help` lists the settings.
