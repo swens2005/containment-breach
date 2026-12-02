@@ -22,8 +22,11 @@ can see the results without installing anything.
 - [x] The maintainer sets the secrets with a script that never shows
       or saves a value.
 - [x] A shared link shows a preview picture, title and description.
-- [ ] The secrets are set and the first deploy was checked in a
+- [x] The secrets are set and the first deploy was checked in a
       browser (waits for the maintainer).
+      Live on 2 December 2026. Checked at 1280 and 320 px: the four
+      pages, real results, no console message, nothing blocked,
+      nothing wider than the screen.
 
 ## Tests
 
