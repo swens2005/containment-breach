@@ -43,3 +43,7 @@ Ideas that are out of scope for the story at hand.
 - A monthly schedule for live runs, once the budget allows.
 - Whether a security certificate is worth adding, once the project is
   live.
+- Dashboard: a cell at 2 of 42 shows "5%" with the label
+  "Contained", while the legend says contained is under 5%. The
+  label follows the exact share (4.8%) and the number is rounded.
+  Show one decimal below 10%, or say "under 5%" another way.
